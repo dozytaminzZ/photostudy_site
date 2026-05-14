@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Studio - Контакты</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .obrazec_pochti {
+      border-left: 4px solid rgb(246, 199, 0);
+      padding-left: 16px;
+      margin-top: 24px;
+    }
+
+    .forma input:focus, .forma textarea:focus {
+      outline: 2px solid rgb(246, 199, 0);
+    }
+  </style>
+</head>
+<body>
+  <header class="headerr">
+    <a class="nazvanie" href="index.html">Photo Studio</a>
+    <input class="burger_menu" type="checkbox" id="menu">
+    <label class="menu_knopk" for="menu">Меню</label>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="portfolio.html">Портфолио</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="contacti.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contacti_verh">
+      <div>
+        <p class="micro_zagolovok">контакты</p>
+        <h1>Давайте обсудим съемку</h1>
+        <p>Напишите, какой формат вам нужен, где удобно встретиться и какой результат хочется получить.</p>
+        <p class="obrazec_pochti" style="font-size: 18px;">Email: VictorKorneplod@example.com</p>
+      </div>
+
+      <form class="forma">
+        <label>
+          Имя
+          <input type="text" placeholder="Ваше имя">
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="mail@example.com">
+        </label>
+        <label>
+          Сообщение
+          <textarea rows="3" placeholder="Дата, место и пара слов об идее"></textarea>
+        </label>
+        <button class="knopka" style="border-radius: 4px;">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footerr">
+    <p>Photo Studio</p>
+    <p>Фотографии про людей, свет и город</p>
+  </footer>
+</body>
+</html>
